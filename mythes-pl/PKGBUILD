@@ -4,7 +4,7 @@
 
 pkgname=mythes-pl
 epoch=1
-pkgver=0.8.70
+pkgver=0.8.76
 pkgrel=1
 pkgdesc='Polish thesaurus'
 arch=('any')
@@ -12,7 +12,7 @@ url='https://dobryslownik.pl/pobierz/'
 license=('LGPL-3.0-only')
 optdepends=('libmythes: offers thesaurus library functions')
 source=("pl-dict-latest-${pkgver}.oxt"::"https://pobierz.dobryslownik.pl/pl-dict-latest.oxt")
-sha256sums=('2e2fb426728420c9b7506df32659391022623dd531ea4eb5b09527a4b7968ca9')
+sha256sums=('b456df80c52256065742c30d1fc6663650f30aca494857e33d144e2c861c81b5')
 
 package() {
   install -dm755 "${pkgdir}"/usr/share/mythes
@@ -26,4 +26,3 @@ package() {
   done
   popd
 }
-
