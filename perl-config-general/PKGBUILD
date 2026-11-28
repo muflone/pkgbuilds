@@ -5,15 +5,15 @@
 pkgname=perl-config-general
 _perl_namespace=Config
 _perl_module=General
-pkgver=2.67
+pkgver=2.69
 pkgrel=1
 pkgdesc="Generic Config Module"
 arch=('any')
 url="https://metacpan.org/dist/${_perl_namespace}-${_perl_module}"
 license=('Artistic-2.0')
 depends=('perl')
-source=("https://www.cpan.org/modules/by-module/${_perl_namespace}/${_perl_namespace}-${_perl_module}-${pkgver}.tar.gz")
-sha256sums=('473d65127b23dac0e8039c01e28bc4072cb9a6e93e81a1ea4893cea08c698db0')
+source=("https://cpan.metacpan.org/authors/id/T/TL/TLINDEN/${_perl_namespace}-${_perl_module}-${pkgver}.tar.gz")
+sha256sums=('6538a47e6950bca0b0b6ac4c69a7a5e915fc52cf060346d935f16570fec86d43')
 options=('!emptydirs')
 
 build() {
@@ -35,6 +35,4 @@ package() {
   cd "${_perl_namespace}-${_perl_module}-${pkgver}"
   unset PERL5LIB PERL_MM_OPT PERL_MB_OPT PERL_LOCAL_LIB_ROOT
   make pure_install INSTALLDIRS=vendor DESTDIR="${pkgdir}"
-  # Delete unuseful files
-  find "${pkgdir}" -name '.packlist' -delete
 }
