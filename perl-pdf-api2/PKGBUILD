@@ -8,7 +8,7 @@
 pkgname=perl-pdf-api2
 _perl_namespace=PDF
 _perl_module=API2
-pkgver=2.048
+pkgver=2.049
 pkgrel=1
 pkgdesc="Faciliates the creation and modification of PDF files"
 arch=('any')
@@ -16,8 +16,8 @@ url="https://metacpan.org/release/${_perl_namespace}-${_perl_module}"
 license=('LGPL-2.1-or-later')
 depends=('perl' 'perl-font-ttf')
 checkdepends=('perl-test-exception' 'perl-test-memory-cycle')
-source=("https://www.cpan.org/modules/by-module/${_perl_namespace}/${_perl_namespace}-${_perl_module}-${pkgver}.tar.gz")
-sha256sums=('369de1a4a5652899a39a45598326248d9c72f02c16812a50e868b7401f634d89')
+source=("https://cpan.metacpan.org/authors/id/S/SS/SSIMMS/${_perl_namespace}-${_perl_module}-${pkgver}.tar.gz")
+sha256sums=('688f3e7c24a97cad42eb9d4a7c8f0b5830191f028d2e94ca2dbc5161070a1cdf')
 options=('!emptydirs')
 
 build() {
@@ -39,6 +39,4 @@ package() {
   cd "${_perl_namespace}-${_perl_module}-${pkgver}"
   unset PERL5LIB PERL_MM_OPT PERL_MB_OPT PERL_LOCAL_LIB_ROOT
   make pure_install INSTALLDIRS=vendor DESTDIR="${pkgdir}"
-  # Delete unuseful files
-  find "${pkgdir}" -name '.packlist' -delete
 }
