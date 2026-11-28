@@ -2,10 +2,10 @@
 # Contributor: Andrea Scarpino <andrea@archlinux.org>
 
 pkgname=mythes-it
-pkgver=2.0.9l
+pkgver=2.09l
 _pkgver=02_09_l
 _date=2008_11_29
-pkgrel=10
+pkgrel=1
 pkgdesc="Italian thesaurus"
 arch=('any')
 url="https://sourceforge.net/projects/linguistico/"
