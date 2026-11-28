@@ -1,3 +1,4 @@
 [dbeaver]
 source = "git"
 git = "https://github.com/dbeaver/dbeaver.git"
+exclude_regex = ".*-rc[0-9]*"

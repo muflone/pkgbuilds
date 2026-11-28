@@ -2,7 +2,7 @@
 # Contributor: Arne Hoch <arne@derhoch.de>
 
 pkgname=dbeaver
-pkgver=26.2.5.1
+pkgver=26.2.5.2
 pkgrel=1
 _DATADAM_API_COMMIT_ID='9bf5638f2d35183b06c5a0a86a612ad49cb2b54c'
 pkgdesc="Free universal SQL Client for developers and database administrators (community edition)"
@@ -22,9 +22,9 @@ source=("${pkgname}-${pkgver}.tar.gz"::"https://github.com/dbeaver/dbeaver/archi
         "${pkgname}.profile.gz"
         "${pkgname}.hook"
         "${pkgname}-remove.hook")
-sha256sums=('078dcfbe2feb2200b9c76d5a8772efead8712b0a9b363dadb3871e6c744b0265'
-            '1c4ce7155198cb5b09c4c8d8a76a48a546b9f5c589dc17dbf5a43c961aafc237'
-            '756c5498eefac1d2e251171682b708137217fa71f37f5d921cba3d29ed7019e8'
+sha256sums=('865197eb794677651711ad87c91b1174460082337e55d07ebf53e3eed4125f26'
+            '50f8138a538aa906b7005d056762fd1faa0ad7bdc1407892c691e178ac66eac5'
+            '78c1fb76d91df10ffbbc3e6f82aca6f212288b4e8ac96d6f41b5e448181b00f7'
             '89253ec5d7eac50d7b1450d2acc0145d7dd242f05394f5944723af58f55bdec5'
             '9480a7d08f680e10c399db070c5a04cbabf282442602a2ef83d1159fe7c3e88b'
             '406a2980806c394670e88b1ae70134900be376c2ea4a4216610591cc8b557526'
