@@ -1,0 +1,5 @@
+[mythes-ro]
+source = "regex"
+url = "https://sourceforge.net/projects/rospell/rss?path=/"
+regex = 'th_ro_RO\.([0-9]+(?:\.[0-9]+)*)\.zip'
+
