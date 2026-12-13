@@ -4,7 +4,7 @@
 pkgname=perl-cpanel-json-xs
 _perl_namespace=Cpanel
 _perl_module=JSON-XS
-pkgver=4.83
+pkgver=4.85
 pkgrel=1
 pkgdesc="cPanel fork of JSON::XS, fast and correct serializing"
 arch=('x86_64')
@@ -12,7 +12,7 @@ license=('Artistic-1.0-Perl' 'GPL-1.0-or-later')
 depends=('perl')
 url="https://metacpan.org/dist/${_perl_namespace}-${_perl_module}"
 source=("https://cpan.metacpan.org/authors/id/R/RU/RURBAN/${_perl_namespace}-${_perl_module}-${pkgver}.tar.gz")
-sha512sums=('62deda9ca8d42177e5068ae6e037bbe5d4c303533ad5243f4305f6f6dfc2feffd6d986d3798dbc72ca837a6bba46cb654e576298586e9a32636d7544937d89a7')
+sha512sums=('50cafa07de9e2727cf876f96dcc158f8e50e3a958e994cabe4250707e1e79c62ceaec00016d8876b67841d2f3995cc9536b2f272fa8d098e6c10ce253dcc0223')
 
 build() {
   cd "${_perl_namespace}-${_perl_module}-${pkgver}"
