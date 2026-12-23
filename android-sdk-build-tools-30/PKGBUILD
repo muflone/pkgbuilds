@@ -2,17 +2,17 @@
 # Contributor: xgdgsc <xgdgsc @t gmail dot com>
 
 pkgname=android-sdk-build-tools-30
-pkgver=r30
+pkgver=r30.0.3
 pkgrel=1
 pkgdesc='Build-Tools for Google Android SDK (aapt, aidl, dexdump, dx, llvm-rs-cc)'
 arch=('i686' 'x86_64')
 url="https://developer.android.com/studio/releases/build-tools"
-license=('custom')
+license=('LicenseRef-custom')
 depends=('gcc-libs' 'zlib')
-optdepends=('lib32-gcc-libs' 'lib32-zlib')
+optdepends=('java-runtime: for apksigner, d8 and dx' 'lib32-gcc-libs' 'lib32-zlib')
 source=("https://dl-ssl.google.com/android/repository/build-tools_${pkgver}-linux.zip")
-sha512sums=('242b115b32d65847093e71ae78244e5c51673d49821afd933782558c6fb706c0b1b114981edef89a8213fe2d8ca53bfbc51015bdde4ee3ced43b7fe0748ed655')
-options=('!strip')
+sha512sums=('7e5d1f672b249d074ba3b1a175bff987983d8e47c573856d5088ebde0be2db0de83c9ee8b8d4a99a358040d50e67a5a135a593feca8997921d818e2d74cdc090')
+options=('!strip' '!debug')
 
 package() {
   cd "${pkgdir}"
