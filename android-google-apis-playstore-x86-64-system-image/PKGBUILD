@@ -1,0 +1,28 @@
+# Maintainer: Muflone http://www.muflone.com/contacts/english/
+
+pkgname=android-google-apis-playstore-x86-64-system-image
+pkgver=37.2_r08
+pkgrel=1
+pkgdesc='Android with Google APIs and Play Store x86_64 Atom System Image, latest API'
+arch=('any')
+url='https://developer.android.com/studio/index.html'
+license=('LicenseRef-android-sdk-license')
+depends=('android-platform')
+optdepends=('qemu' 'libvirt')
+provides=("${pkgname}-${pkgver/_*/}")
+conflicts=("${pkgname}-${pkgver/_*/}")
+options=('!strip' '!debug')
+source=("${pkgname}-${pkgver}.zip"::"https://dl.google.com/android/repository/sys-img/google_apis_playstore/x86_64-${pkgver}.zip"
+        "package.xml")
+sha256sums=('3da9bb1f20619b3a3b815daac147c5e1fb9c6d712c76775e69aec13ada6dff0c'
+            '1078348f0d75329a2ec782b13693dba36db98d02d109a73c3c167321cb00e1e3')
+
+package() {
+  # Install files
+  install -d -m 755 "${pkgdir}/opt/android-sdk/system-images/android-${pkgver/_*/}/google_apis_playstore"
+  cp -r 'x86_64' "${pkgdir}/opt/android-sdk/system-images/android-${pkgver/_*/}/google_apis_playstore/"
+  # Install license
+  install -D -m 644 "package.xml" "${pkgdir}/usr/share/licenses/${pkgname}/package.xml"
+  ln -s "/usr/share/licenses/${pkgname}/package.xml" \
+    "${pkgdir}/opt/android-sdk/system-images/android-${pkgver/_*/}/google_apis_playstore/x86_64/"
+}
